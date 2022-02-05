@@ -1,4 +1,10 @@
-My system will allow any users to create tickets,
-but there must be a login by employees to access the rest of the ticket system.
-This will ensure that only employees have access to the retrieve, update, and delete pages, to ensure the system isn't tampered with.
-There will also be a page for employees to log important notes about work done, and other notes are stored.
+# Functional Requirements
+
+ID | Requirement | Priority 
+1 | Employees should be able to login. | High
+2 | Customers and Employees should be able to CREATE tickets. | High
+3 | Separate tables for Employee information and tickets. | High
+3 | Employees should be able to RETRIEVE tickets. | High
+4 | Employees should be able to UPDATE tickets. | Medium
+5 | Employees should be able to DELETE tickets | Low
+
